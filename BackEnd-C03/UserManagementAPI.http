@@ -1,0 +1,7 @@
+@UserManagementAPI_HostAddress = http://localhost:5117
+
+GET {{UserManagementAPI_HostAddress}}/users/
+X-API-KEY: 59A34ACD63384940A0DC16FC175AE9E2
+Accept: application/json
+
+###
